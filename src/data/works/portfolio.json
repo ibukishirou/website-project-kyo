@@ -1,6 +1,19 @@
 [
   {
     "plan": "basic",
+    "title": "ずうっといっしょ！ / キタニタツヤ",
+    "client": "伊吹しろう",
+    "date": "2026-11",
+    "mainVideo": "https://youtu.be/129oJbR6J_c",
+    "subMedia": [
+      "https://x.com/ibukishirou/status/2126964392420147511"
+    ],
+    "tags": [
+      "ダーク"
+    ]
+  },
+  {
+    "plan": "basic",
     "title": "テレキャスタービーボーイ / すりぃ",
     "client": "KUPO",
     "date": "2026-11",
