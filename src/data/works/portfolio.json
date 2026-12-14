@@ -1,6 +1,20 @@
 [
   {
     "plan": "basic",
+    "title": "Azalea / 米津玄師",
+    "client": "みらいちゃん",
+    "date": "2026-11",
+    "mainVideo": "https://youtu.be/ObQgFnIlBOw",
+    "subMedia": [
+      "https://x.com/mirai__channel/status/2132054171046035928"
+    ],
+    "tags": [
+      "きれい",
+      "バラード"
+    ]
+  },
+  {
+    "plan": "basic",
     "title": "ずうっといっしょ！ / キタニタツヤ",
     "client": "伊吹しろう",
     "date": "2026-11",
