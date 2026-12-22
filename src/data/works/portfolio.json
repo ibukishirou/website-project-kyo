@@ -1,5 +1,59 @@
 [
   {
+    "plan": "basic",
+    "title": "バレリーコ / みきとP",
+    "client": "ゆのせ",
+    "date": "2026-12",
+    "mainVideo": "https://www.youtube.com/watch?v=keioPd1i2c8",
+    "subMedia": [
+      "https://x.com/yuno_se/status/2134189030149640583"
+    ],
+    "tags": [
+      "きれい",
+      "レトロ"
+    ]
+  },
+  {
+    "plan": "basic",
+    "title": "WAVE / niki",
+    "client": "青藍かずさ",
+    "date": "2026-12",
+    "mainVideo": "https://www.youtube.com/watch?v=fRA3WQ1NYKw",
+    "subMedia": [],
+    "tags": [
+      "電脳",
+      "きれい"
+    ]
+  },
+  {
+    "plan": "basic",
+    "title": "アンドロイドガール / DECO*27",
+    "client": "音苑",
+    "date": "2026-12",
+    "mainVideo": "https://youtu.be/WcgvALfetlI",
+    "subMedia": [
+      "https://x.com/neon_phg/status/2134258103436914916"
+    ],
+    "tags": [
+      "きれい",
+      "ロック"
+    ]
+  },
+  {
+    "plan": "basic",
+    "title": "ドーナツホール / 米津玄師",
+    "client": "伊吹しろう",
+    "date": "2026-12",
+    "mainVideo": "https://www.youtube.com/watch?v=cMC5KVThivg",
+    "subMedia": [
+      "https://x.com/ibukishirou/status/2133532671661797467"
+    ],
+    "tags": [
+      "かっこいい",
+      "ロック"
+    ]
+  },
+  {
     "plan": "simple",
     "title": "マーシャル・マキシマイザー / 柊マグネタイト",
     "client": "水月ミメイ",
