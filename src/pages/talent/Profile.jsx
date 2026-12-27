@@ -138,7 +138,7 @@ const Profile = () => {
                   </div>
                   <div className={styles.infoItem}>
                     <dt>活動内容</dt>
-                    <dd>ゲーム実況</dd>
+                    <dd>ゲーム全般、配信、歌</dd>
                   </div>
                   <div className={styles.infoItem}>
                     <dt>ファンマーク</dt>

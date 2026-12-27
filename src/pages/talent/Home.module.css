@@ -117,14 +117,17 @@
 }
 
 .linksGrid {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: var(--spacing-lg);
   max-width: 1200px;
   margin: 0 auto;
 }
 
 .linkCard {
+  flex: 1 1 0;
+  max-width: 172px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -180,11 +183,12 @@
   }
 
   .linksGrid {
-    grid-template-columns: repeat(2, 1fr);
     gap: var(--spacing-sm);
   }
-  
+
   .linkCard {
+    flex: 0 1 calc(50% - var(--spacing-sm) / 2);
+    max-width: calc(50% - var(--spacing-sm) / 2);
     min-height: 100px;
     padding: var(--spacing-md);
   }

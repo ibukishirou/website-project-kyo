@@ -46,6 +46,22 @@ const Guidelines = () => {
           </div>
         </section>
 
+        {/* 配信時の注意事項 */}
+        <section className={styles.section}>
+          <div className={styles.card}>
+            <h2 className={styles.sectionTitle}>配信時の注意事項</h2>
+            <div className={styles.textContent}>
+              <p>
+                配信視聴の際は、配信ルールとマナーを守ってください。
+                <br />
+                鳩行為、響以外の名前を出す行為、配信中に話している内容とは関係ない内容を話すのはお控えください。
+                <br />
+                荒らし行為(同コメ連投、アンチコメ等)についてはこちらで厳粛に対応いたします。
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* ファンアート依頼 */}
         <section className={styles.section}>
           <div className={styles.card}>
