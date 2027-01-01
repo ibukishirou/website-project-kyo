@@ -9,7 +9,8 @@
     "deliveryTime": "約20日",
     "referenceUrl": "https://www.youtube.com/watch?v=UP2StjNO3vw",
     "referenceTitle": "プレミアムMV参考動画",
-    "portfolioUrl": "/works/portfolio/premium"
+    "portfolioUrl": "/works/portfolio/premium",
+    "salePrice": "￥27,000～"
   },
   "ベーシックMV": {
     "price": "￥8,000～",
@@ -21,7 +22,8 @@
     "deliveryTime": "約10日",
     "referenceUrl": "https://www.youtube.com/watch?v=ql0_-AFCCNw",
     "referenceTitle": "ベーシックMV参考動画",
-    "portfolioUrl": "/works/portfolio/basic"
+    "portfolioUrl": "/works/portfolio/basic",
+    "salePrice": "￥7,200～"
   },
   "シンプルMV": {
     "price": "￥3,000～",
@@ -33,7 +35,8 @@
     "deliveryTime": "約5日",
     "referenceUrl": "https://www.youtube.com/watch?v=H5hVzHsBRhM",
     "referenceTitle": "シンプルMV参考動画",
-    "portfolioUrl": "/works/portfolio/simple"
+    "portfolioUrl": "/works/portfolio/simple",
+    "salePrice": "￥2,700～"
   },
   "オプション": {
     "items": [

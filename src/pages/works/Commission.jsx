@@ -95,10 +95,23 @@ const Commission = () => {
                   <div className={styles.menuContent}>
                     <div className={styles.menuHeader}>
                       <h3 className={styles.menuName}>{menuName}</h3>
-                      <div className={styles.priceTag}>
-                        <i className="fas fa-tag"></i>
-                        <span>{item.price}</span>
-                      </div>
+                      {item.salePrice ? (
+                        <div className={styles.priceBlock}>
+                          <div className={styles.catchphraseBadge}>
+                            <div className={styles.catchphraseBadgeText}>期間限定10%OFF</div>
+                          </div>
+                          <div className={styles.priceRow}>
+                            <span className={styles.regularPrice}>{item.price}</span>
+                            <span className={styles.priceArrow}>→</span>
+                            <span className={styles.discountPrice}>{item.salePrice}</span>
+                          </div>
+                        </div>
+                      ) : (
+                        <div className={styles.priceTag}>
+                          <i className="fas fa-tag"></i>
+                          <span>{item.price}</span>
+                        </div>
+                      )}
                     </div>
                     
                     <p className={styles.menuDescription} style={{ whiteSpace: 'pre-line' }}>
